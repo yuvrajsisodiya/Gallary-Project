@@ -38,7 +38,7 @@ const App = () => {
       );
     });
   }
-
+    
   return (
     // parent div
     <div className="bg-blue-400 min-h-screen p-5 overflow-auto">
